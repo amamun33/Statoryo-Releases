@@ -16,39 +16,33 @@ downloads only, and the source code is not published.
 | Computer | File | Install |
 |---|---|---|
 | Windows 10 or 11 (64-bit) | `Statoryo_<version>_x64-setup.exe` | Run it. |
-| Ubuntu, Debian and similar Linux | `Statoryo_<version>_amd64.deb` | `sudo apt install ./Statoryo_<version>_amd64.deb` |
-| Any 64-bit Linux | `Statoryo_<version>_amd64.AppImage` | `chmod +x Statoryo_<version>_amd64.AppImage`, then open it. |
+| Mac with Apple silicon (M1 or newer) | `Statoryo_<version>_aarch64.dmg` | Open it and drag Statoryo to Applications. |
 
-The Linux packages need a recent system: Ubuntu 24.04 or newer, or another distribution of the same
-age. A release notes at the top when a platform's package is still to come.
-
-**The offline edition** (`Statoryo-Offline_…`) is the same app without any online features: it
-contains no code that connects to the internet, and its assistant cannot be turned on. It installs
-beside the standard edition.
+A release notes at the top when a platform's package is still to come.
 
 ## The first start
 
 The packages are not yet signed with a code-signing certificate, so your computer may warn you once:
 
 - **Windows:** SmartScreen says "Windows protected your PC". Click **More info**, then **Run anyway**.
-- **Linux (AppImage):** allow it to run (the `chmod +x` above, or Properties, Permissions,
-  *Allow executing file as program*).
+- **macOS:** the first time, macOS says it cannot check Statoryo for malicious software. Open
+  **System Settings**, then **Privacy & Security**, scroll down and click **Open Anyway** next to
+  the message about Statoryo, then confirm.
 
 ## Check a download
 
 Each release has a `SHA256SUMS.txt` with the checksum of each package:
 
-```bash
-sha256sum --check --ignore-missing SHA256SUMS.txt
-```
+- **Windows (PowerShell):** `Get-FileHash .\Statoryo_<version>_x64-setup.exe`
+- **macOS (Terminal):** `shasum -a 256 Statoryo_<version>_aarch64.dmg`
 
-On Windows (PowerShell): `Get-FileHash .\Statoryo_<version>_x64-setup.exe`, and compare it with the line in `SHA256SUMS.txt`.
+Compare the result with the line for that file in `SHA256SUMS.txt`.
 
 ## Your data
 
 Statoryo keeps your projects and data on your own computer. It connects to the internet only when
 you ask it to: the AI assistant, once you turn it on with your own key and agree to what it sends,
-and a check for updates (both in the standard edition only).
+and a check for updates.
 
 ## Problems and ideas
 
