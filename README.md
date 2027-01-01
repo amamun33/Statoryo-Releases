@@ -15,14 +15,16 @@ downloads only, and the source code is not published.
 
 | Computer | File | Install |
 |---|---|---|
-| Windows 10 or 11 (64-bit) | `Statoryo_<version>_x64-setup.exe` | Run it. |
 | Mac with Apple silicon (M1 or newer) | `Statoryo_<version>_aarch64.dmg` | Open it and drag Statoryo to Applications. |
+| Windows 10 or 11 (64-bit) | `Statoryo_0.3.0-beta.1_x64-setup.exe`, in the [0.3.0-beta.1 release](../../releases/tag/v0.3.0-beta.1) | Run it. |
 
-A release notes at the top when a platform's package is still to come.
+From 0.3.0-beta.2 on, new versions are released for macOS only. The last Windows package is
+0.3.0-beta.1.
 
 ## The first start
 
-The packages are not yet signed with a code-signing certificate, so your computer may warn you once:
+The packages are not signed with a developer certificate (the Mac app is signed ad hoc from
+0.3.0-beta.2, but not notarised), so your computer may warn you once:
 
 - **Windows:** SmartScreen says "Windows protected your PC". Click **More info**, then **Run anyway**.
 - **macOS:** the first time, macOS says it cannot check Statoryo for malicious software. Open
