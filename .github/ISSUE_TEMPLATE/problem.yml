@@ -1,0 +1,28 @@
+name: Problem report
+description: Something in Statoryo does not work as it should
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you. Please do not attach participant data or any file with personal information."
+  - type: input
+    id: version
+    attributes:
+      label: Version and edition
+      description: Settings, General, About shows both.
+      placeholder: 0.3.0-beta.1, standard
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Computer
+      options: [Windows, Linux (.deb), Linux (AppImage), macOS]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: The steps that lead to it help most.
+    validations:
+      required: true
