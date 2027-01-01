@@ -7,8 +7,9 @@ writes reports. R and Quarto are included, so nothing else needs to be installed
 
 **Download:** see [Releases](../../releases) (on the right). The newest version is marked *Latest*.
 
-Statoryo is free of charge. It is not open source: this repository holds the downloads only, and the
-source code is not published.
+Statoryo is free for personal, educational and research use; commercial use needs the author's
+written permission (see [LICENSE.md](LICENSE.md)). It is not open source: this repository holds the
+downloads only, and the source code is not published.
 
 ## Which file?
 
