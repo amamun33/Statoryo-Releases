@@ -2,171 +2,225 @@
 
 Statoryo includes the software below, made by others. Each part is used under its own licence,
 and the Statoryo licence does not limit the rights those licences give you. Several parts, R among
-them, are under the GNU General Public License (GPL): you may get their source code from the places
-listed here. You can also ask for a copy of the source code of any GPL part, as it is in a Statoryo
-release, through this repository's Issues page; this offer is valid for three years after that
-release.
+them, are under the GNU General Public License (GPL) or the GNU Lesser General Public License (LGPL):
+you may get their source code from the places listed here. You can also ask for a copy of the source
+code of any GPL or LGPL part, as it is in a Statoryo release, through this repository's Issues page;
+this offer is valid for three years after that release.
 
 The R program and packages run as a separate program that Statoryo starts; they are not built into
 Statoryo's own program.
 
-This list was made from the linux-x64 runtime of Statoryo (R 4.3.3, 144 R packages, Quarto 1.11.10).
-The other platforms bundle R and Quarto of the same versions and the same R packages, from CRAN's
-builds for that platform; their versions can differ slightly from those listed.
+This list was made from the runtimes of macOS (Apple silicon) in Statoryo 0.3.0-beta.2 and Windows (x64) in Statoryo 0.3.0-beta.1: R 4.3.3, 132 R packages and
+Quarto 1.11.10. Each platform has CRAN's own builds of R and the packages for that platform, so a
+package's version can differ between platforms; both are listed.
 
 ## R
 
 R 4.3.3, GPL-2 | GPL-3, copyright The R Core Team and others.
-Source: [R-4.3.3.tar.gz](https://cran.r-project.org/src/base/R-4/R-4.3.3.tar.gz). This build uses Ubuntu's R (source package `r-base` 4.3.3-2build2, [source](https://launchpad.net/ubuntu/+source/r-base/4.3.3-2build2)).
+Source: [R-4.3.3.tar.gz](https://cran.r-project.org/src/base/R-4/R-4.3.3.tar.gz).
+R's own list of the code it includes from others is in the installed app, in `runtime/R/doc/COPYRIGHTS`.
 
 ## R packages
 
-| Package | Version | Licence | Source |
-|---|---|---|---|
-| askpass | 1.2.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/askpass/askpass_1.2.0.tar.gz) |
-| backports | 1.4.1 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/backports/backports_1.4.1.tar.gz) |
-| base64enc | 0.1-3 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/base64enc/base64enc_0.1-3.tar.gz) |
-| BayesFactor | 0.9.12-4.7 | GPL-2 | [CRAN](https://cran.r-project.org/src/contrib/Archive/BayesFactor/BayesFactor_0.9.12-4.7.tar.gz) |
-| bit | 4.0.5 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/bit/bit_4.0.5.tar.gz) |
-| bit64 | 4.0.5 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/bit64/bit64_4.0.5.tar.gz) |
-| boot | 1.3-30 | Unlimited | [CRAN](https://cran.r-project.org/src/contrib/Archive/boot/boot_1.3-30.tar.gz) |
-| brio | 1.1.5 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/brio/brio_1.1.5.tar.gz) |
-| broom | 1.0.5 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/broom/broom_1.0.5.tar.gz) |
-| bslib | 0.6.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/bslib/bslib_0.6.1.tar.gz) |
-| cachem | 1.0.8 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/cachem/cachem_1.0.8.tar.gz) |
-| callr | 3.8.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/callr/callr_3.8.0.tar.gz) |
-| cellranger | 1.1.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/cellranger/cellranger_1.1.0.tar.gz) |
-| cli | 3.6.6 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/cli/cli_3.6.6.tar.gz) |
-| clipr | 0.8.0 | GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/clipr/clipr_0.8.0.tar.gz) |
-| coda | 0.19-4.1 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/coda/coda_0.19-4.1.tar.gz) |
-| colorspace | 2.1-0 | BSD_3_clause + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/colorspace/colorspace_2.1-0.tar.gz) |
-| contfrac | 1.1-12 | GPL-2 | [CRAN](https://cran.r-project.org/src/contrib/Archive/contfrac/contfrac_1.1-12.tar.gz) |
-| cpp11 | 0.5.5 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/cpp11/cpp11_0.5.5.tar.gz) |
-| crayon | 1.5.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/crayon/crayon_1.5.2.tar.gz) |
-| curl | 5.2.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/curl/curl_5.2.0.tar.gz) |
-| desc | 1.4.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/desc/desc_1.4.3.tar.gz) |
-| deSolve | 1.40 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/deSolve/deSolve_1.40.tar.gz) |
-| DiagrammeR | 1.0.12 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/DiagrammeR/DiagrammeR_1.0.12.tar.gz) |
-| DiagrammeRsvg | 0.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/DiagrammeRsvg/DiagrammeRsvg_0.1.tar.gz) |
-| diffobj | 0.3.5 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/diffobj/diffobj_0.3.5.tar.gz) |
-| digest | 0.6.34 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/digest/digest_0.6.34.tar.gz) |
-| dplyr | 1.1.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/dplyr/dplyr_1.1.4.tar.gz) |
-| ellipsis | 0.3.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/ellipsis/ellipsis_0.3.2.tar.gz) |
-| elliptic | 1.4-0 | GPL-2 | [CRAN](https://cran.r-project.org/src/contrib/Archive/elliptic/elliptic_1.4-0.tar.gz) |
-| evaluate | 1.0.5 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/evaluate/evaluate_1.0.5.tar.gz) |
-| fansi | 1.0.5 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/fansi/fansi_1.0.5.tar.gz) |
-| farver | 2.1.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/farver/farver_2.1.1.tar.gz) |
-| fastmap | 1.1.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/fastmap/fastmap_1.1.1.tar.gz) |
-| fontawesome | 0.5.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/fontawesome/fontawesome_0.5.2.tar.gz) |
-| forcats | 1.0.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/forcats/forcats_1.0.0.tar.gz) |
-| fs | 1.6.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/fs/fs_1.6.3.tar.gz) |
-| generics | 0.1.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/generics/generics_0.1.3.tar.gz) |
-| ggplot2 | 3.4.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/ggplot2/ggplot2_3.4.4.tar.gz) |
-| glue | 1.7.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/glue/glue_1.7.0.tar.gz) |
-| GPArotation | 2026.8-2 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/GPArotation/GPArotation_2026.8-2.tar.gz) |
-| gtable | 0.3.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/gtable/gtable_0.3.4.tar.gz) |
-| haven | 2.6.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/haven/haven_2.6.1.tar.gz) |
-| highr | 0.10 | GPL | [CRAN](https://cran.r-project.org/src/contrib/Archive/highr/highr_0.10.tar.gz) |
-| hms | 1.1.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/hms/hms_1.1.3.tar.gz) |
-| htmltools | 0.5.7 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/htmltools/htmltools_0.5.7.tar.gz) |
-| htmlwidgets | 1.6.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/htmlwidgets/htmlwidgets_1.6.4.tar.gz) |
-| hypergeo | 1.2-13 | GPL-2 | [CRAN](https://cran.r-project.org/src/contrib/Archive/hypergeo/hypergeo_1.2-13.tar.gz) |
-| igraph | 2.3.4 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/igraph/igraph_2.3.4.tar.gz) |
-| isoband | 0.2.7 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/isoband/isoband_0.2.7.tar.gz) |
-| jquerylib | 0.1.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/jquerylib/jquerylib_0.1.4.tar.gz) |
-| jsonlite | 2.0.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/jsonlite/jsonlite_2.0.0.tar.gz) |
-| knitr | 1.45 | GPL | [CRAN](https://cran.r-project.org/src/contrib/Archive/knitr/knitr_1.45.tar.gz) |
-| labeling | 0.4.3 | MIT + file LICENSE or Unlimited | [CRAN](https://cran.r-project.org/src/contrib/Archive/labeling/labeling_0.4.3.tar.gz) |
-| lattice | 0.22-5 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/lattice/lattice_0.22-5.tar.gz) |
-| lavaan | 0.6-17 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/lavaan/lavaan_0.6-17.tar.gz) |
-| lifecycle | 1.0.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/lifecycle/lifecycle_1.0.4.tar.gz) |
-| lme4 | 1.1-35.5 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/lme4/lme4_1.1-35.5.tar.gz) |
-| lmerTest | 3.1-3 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/lmerTest/lmerTest_3.1-3.tar.gz) |
-| magrittr | 2.0.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/magrittr/magrittr_2.0.3.tar.gz) |
-| MASS | 7.3-60.0.1 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/MASS/MASS_7.3-60.0.1.tar.gz) |
-| Matrix | 1.6-5 | GPL (>= 2) or file LICENCE | [CRAN](https://cran.r-project.org/src/contrib/Archive/Matrix/Matrix_1.6-5.tar.gz) |
-| MatrixModels | 0.5-3 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/MatrixModels/MatrixModels_0.5-3.tar.gz) |
-| memoise | 2.0.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/memoise/memoise_2.0.1.tar.gz) |
-| mgcv | 1.9-1 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/mgcv/mgcv_1.9-1.tar.gz) |
-| mice | 3.20.0 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/mice/mice_3.20.0.tar.gz) |
-| mime | 0.12 | GPL | [CRAN](https://cran.r-project.org/src/contrib/Archive/mime/mime_0.12.tar.gz) |
-| minqa | 1.2.6 | GPL-2 | [CRAN](https://cran.r-project.org/src/contrib/Archive/minqa/minqa_1.2.6.tar.gz) |
-| mnormt | 2.1.1 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/mnormt/mnormt_2.1.1.tar.gz) |
-| munsell | 0.5.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/munsell/munsell_0.5.0.tar.gz) |
-| mvtnorm | 1.2-4 | GPL-2 | [CRAN](https://cran.r-project.org/src/contrib/Archive/mvtnorm/mvtnorm_1.2-4.tar.gz) |
-| nanoparquet | 0.5.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/nanoparquet/nanoparquet_0.5.2.tar.gz) |
-| nlme | 3.1-164 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/nlme/nlme_3.1-164.tar.gz) |
-| nloptr | 2.0.3 | LGPL (>= 3) | [CRAN](https://cran.r-project.org/src/contrib/Archive/nloptr/nloptr_2.0.3.tar.gz) |
-| nnet | 7.3-19 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/nnet/nnet_7.3-19.tar.gz) |
-| numDeriv | 2016.8-1.1 | GPL-2 | [CRAN](https://cran.r-project.org/src/contrib/Archive/numDeriv/numDeriv_2016.8-1.1.tar.gz) |
-| officer | 0.6.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/officer/officer_0.6.4.tar.gz) |
-| openssl | 2.1.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/openssl/openssl_2.1.1.tar.gz) |
-| openxlsx | 4.2.9 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/openxlsx/openxlsx_4.2.9.tar.gz) |
-| ordinal | 2023.12-4 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/ordinal/ordinal_2023.12-4.tar.gz) |
-| otel | 0.3.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/otel/otel_0.3.0.tar.gz) |
-| pbapply | 1.7-2 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/pbapply/pbapply_1.7-2.tar.gz) |
-| pbivnorm | 0.6.0 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/pbivnorm/pbivnorm_0.6.0.tar.gz) |
-| pdftools | 3.4.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/pdftools/pdftools_3.4.0.tar.gz) |
-| pillar | 1.9.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/pillar/pillar_1.9.0.tar.gz) |
-| pkgbuild | 1.4.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/pkgbuild/pkgbuild_1.4.3.tar.gz) |
-| pkgconfig | 2.0.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/pkgconfig/pkgconfig_2.0.3.tar.gz) |
-| pkgload | 1.5.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/pkgload/pkgload_1.5.3.tar.gz) |
-| praise | 1.0.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/praise/praise_1.0.0.tar.gz) |
-| prettyunits | 1.2.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/prettyunits/prettyunits_1.2.0.tar.gz) |
-| processx | 3.10.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/processx/processx_3.10.0.tar.gz) |
-| progress | 1.2.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/progress/progress_1.2.3.tar.gz) |
-| ps | 1.9.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/ps/ps_1.9.3.tar.gz) |
-| psych | 2.6.9 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/psych/psych_2.6.9.tar.gz) |
-| purrr | 1.0.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/purrr/purrr_1.0.2.tar.gz) |
-| pwr | 1.3-0 | GPL (>= 3) | [CRAN](https://cran.r-project.org/src/contrib/Archive/pwr/pwr_1.3-0.tar.gz) |
-| qpdf | 1.3.2 | Apache License 2.0 | [CRAN](https://cran.r-project.org/src/contrib/Archive/qpdf/qpdf_1.3.2.tar.gz) |
-| quadprog | 1.5-8 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/quadprog/quadprog_1.5-8.tar.gz) |
-| R6 | 2.6.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/R6/R6_2.6.1.tar.gz) |
-| ragg | 1.2.7 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/ragg/ragg_1.2.7.tar.gz) |
-| rappdirs | 0.3.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/rappdirs/rappdirs_0.3.3.tar.gz) |
-| RColorBrewer | 1.1-3 | Apache License 2.0 | [CRAN](https://cran.r-project.org/src/contrib/Archive/RColorBrewer/RColorBrewer_1.1-3.tar.gz) |
-| Rcpp | 1.0.12 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/Rcpp/Rcpp_1.0.12.tar.gz) |
-| RcppEigen | 0.3.4.0.0 | GPL (>= 2) or file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/RcppEigen/RcppEigen_0.3.4.0.0.tar.gz) |
-| readr | 2.2.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/readr/readr_2.2.0.tar.gz) |
-| readxl | 1.6.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/readxl/readxl_1.6.0.tar.gz) |
-| rematch | 2.0.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/rematch/rematch_2.0.0.tar.gz) |
-| rlang | 1.3.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/rlang/rlang_1.3.0.tar.gz) |
-| rmarkdown | 2.25 | GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/rmarkdown/rmarkdown_2.25.tar.gz) |
-| rpart | 4.1.23 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/rpart/rpart_4.1.23.tar.gz) |
-| rprojroot | 2.0.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/rprojroot/rprojroot_2.0.4.tar.gz) |
-| rstudioapi | 0.15.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/rstudioapi/rstudioapi_0.15.0.tar.gz) |
-| S7 | 1.0.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/S7/S7_1.0.1.tar.gz) |
-| sass | 0.4.8 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/sass/sass_0.4.8.tar.gz) |
-| scales | 1.3.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/scales/scales_1.3.0.tar.gz) |
-| seminr | 2.6.0 | GPL-3 | [CRAN](https://cran.r-project.org/src/contrib/Archive/seminr/seminr_2.6.0.tar.gz) |
-| semTools | 0.5-7 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/semTools/semTools_0.5-7.tar.gz) |
-| stringi | 1.8.3 | file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/stringi/stringi_1.8.3.tar.gz) |
-| stringr | 1.5.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/stringr/stringr_1.5.1.tar.gz) |
-| survival | 3.5-8 | LGPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/survival/survival_3.5-8.tar.gz) |
-| sys | 3.4.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/sys/sys_3.4.2.tar.gz) |
-| systemfonts | 1.0.5 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/systemfonts/systemfonts_1.0.5.tar.gz) |
-| testthat | 3.3.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/testthat/testthat_3.3.2.tar.gz) |
-| textshaping | 0.3.7 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/textshaping/textshaping_0.3.7.tar.gz) |
-| tibble | 3.2.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/tibble/tibble_3.2.1.tar.gz) |
-| tidyr | 1.3.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/tidyr/tidyr_1.3.1.tar.gz) |
-| tidyselect | 1.2.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/tidyselect/tidyselect_1.2.0.tar.gz) |
-| tinytex | 0.49 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/tinytex/tinytex_0.49.tar.gz) |
-| tzdb | 0.4.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/tzdb/tzdb_0.4.0.tar.gz) |
-| ucminf | 1.2.1 | GPL (>= 2) | [CRAN](https://cran.r-project.org/src/contrib/Archive/ucminf/ucminf_1.2.1.tar.gz) |
-| utf8 | 1.2.4 | Apache License (== 2.0) or file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/utf8/utf8_1.2.4.tar.gz) |
-| uuid | 1.2-0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/uuid/uuid_1.2-0.tar.gz) |
-| V8 | 4.4.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/V8/V8_4.4.1.tar.gz) |
-| vctrs | 0.6.5 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/vctrs/vctrs_0.6.5.tar.gz) |
-| viridisLite | 0.4.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/viridisLite/viridisLite_0.4.2.tar.gz) |
-| visNetwork | 2.1.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/visNetwork/visNetwork_2.1.4.tar.gz) |
-| vroom | 1.7.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/vroom/vroom_1.7.1.tar.gz) |
-| waldo | 0.6.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/waldo/waldo_0.6.2.tar.gz) |
-| withr | 3.0.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/withr/withr_3.0.3.tar.gz) |
-| writexl | 2.0.1 | BSD_2_clause + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/writexl/writexl_2.0.1.tar.gz) |
-| xfun | 0.41 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/xfun/xfun_0.41.tar.gz) |
-| xml2 | 1.3.6 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/xml2/xml2_1.3.6.tar.gz) |
-| yaml | 2.3.8 | BSD_3_clause + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/yaml/yaml_2.3.8.tar.gz) |
-| zip | 2.3.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/src/contrib/Archive/zip/zip_2.3.1.tar.gz) |
+CRAN keeps the source of every version of a package: the page linked lists the current one, and its
+"Old sources" link the earlier ones.
+
+| Package | macOS (Apple silicon) | Windows (x64) | Licence | Source |
+|---|---|---|---|---|
+| askpass | 1.2.1 | 1.2.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=askpass) |
+| backports | 1.5.0 | 1.5.1 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/package=backports) |
+| base64enc | 0.1-3 | 0.1-6 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/package=base64enc) |
+| BayesFactor | 0.9.12-4.7 | 0.9.12-4.7 | GPL-2 | [CRAN](https://cran.r-project.org/package=BayesFactor) |
+| bit | 4.6.0 | 4.6.0 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/package=bit) |
+| bit64 | 4.6.0-1 | 4.8.6 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/package=bit64) |
+| boot | 1.3-29 | 1.3-29 | Unlimited | [CRAN](https://cran.r-project.org/package=boot) |
+| broom | 1.0.8 | 1.0.13 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=broom) |
+| bslib | 0.9.0 | 0.12.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=bslib) |
+| cachem | 1.1.0 | 1.1.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=cachem) |
+| carrier | not included | 0.4.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=carrier) |
+| cellranger | 1.1.0 | 1.1.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=cellranger) |
+| cli | 3.6.5 | 3.6.6 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=cli) |
+| clipr | 0.8.0 | 0.8.1 | GPL-3 | [CRAN](https://cran.r-project.org/package=clipr) |
+| coda | 0.19-4.1 | 0.19-4.1 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=coda) |
+| contfrac | 1.1-12 | 1.1-13 | GPL-2 | [CRAN](https://cran.r-project.org/package=contfrac) |
+| cpp11 | 0.5.2 | 0.5.5 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=cpp11) |
+| crayon | 1.5.3 | 1.5.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=crayon) |
+| curl | 6.4.0 | 8.3.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=curl) |
+| deSolve | 1.40 | 1.42 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=deSolve) |
+| DiagrammeR | 1.0.11 | 1.0.12 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=DiagrammeR) |
+| DiagrammeRsvg | 0.1 | 0.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=DiagrammeRsvg) |
+| digest | 0.6.37 | 0.6.39 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=digest) |
+| dplyr | 1.1.4 | 1.2.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=dplyr) |
+| elliptic | 1.4-0 | 1.5-1 | GPL-2 | [CRAN](https://cran.r-project.org/package=elliptic) |
+| evaluate | 1.0.4 | 1.0.5 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=evaluate) |
+| farver | 2.1.2 | 2.1.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=farver) |
+| fastmap | 1.2.0 | 1.2.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=fastmap) |
+| fontawesome | 0.5.3 | 0.5.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=fontawesome) |
+| forcats | 1.0.0 | 1.0.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=forcats) |
+| fs | 1.6.6 | 2.1.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=fs) |
+| generics | 0.1.4 | 0.1.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=generics) |
+| ggplot2 | 3.5.2 | 4.0.5 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=ggplot2) |
+| glue | 1.8.0 | 1.8.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=glue) |
+| GPArotation | 2026.8-2 | 2026.8-2 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=GPArotation) |
+| gtable | 0.3.6 | 0.3.6 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=gtable) |
+| haven | 2.6.1 | 2.6.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=haven) |
+| highr | 0.11 | 0.12 | GPL | [CRAN](https://cran.r-project.org/package=highr) |
+| hms | 1.1.3 | 1.1.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=hms) |
+| htmltools | 0.5.8.1 | 0.5.9 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=htmltools) |
+| htmlwidgets | 1.6.4 | 1.6.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=htmlwidgets) |
+| hypergeo | 1.2-14 | 1.2-15 | GPL-2 | [CRAN](https://cran.r-project.org/package=hypergeo) |
+| igraph | 2.1.4 | 2.3.4 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=igraph) |
+| isoband | 0.2.7 | 0.3.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=isoband) |
+| jquerylib | 0.1.4 | 0.1.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=jquerylib) |
+| jsonlite | 2.0.0 | 2.1.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=jsonlite) |
+| knitr | 1.50 | 1.53 | GPL | [CRAN](https://cran.r-project.org/package=knitr) |
+| labeling | 0.4.3 | 0.4.3 | MIT + file LICENSE or Unlimited | [CRAN](https://cran.r-project.org/package=labeling) |
+| lattice | 0.22-5 | 0.22-5 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=lattice) |
+| lavaan | 0.6-17 | 0.6-17 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=lavaan) |
+| lifecycle | 1.0.4 | 1.0.5 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=lifecycle) |
+| lme4 | 1.1-35.5 | 1.1-35.5 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=lme4) |
+| lmerTest | 3.1-3 | 3.1-3 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=lmerTest) |
+| lobstr | not included | 1.2.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=lobstr) |
+| magrittr | 2.0.3 | 2.0.5 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=magrittr) |
+| MASS | 7.3-60.0.1 | 7.3-60.0.1 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/package=MASS) |
+| Matrix | 1.6-5 | 1.6-5 | GPL (>= 2) or file LICENCE | [CRAN](https://cran.r-project.org/package=Matrix) |
+| MatrixModels | 0.5-4 | 0.5-4 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=MatrixModels) |
+| memoise | 2.0.1 | 2.0.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=memoise) |
+| mgcv | 1.9-1 | not included | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=mgcv) |
+| mice | 3.20.0 | 3.20.0 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=mice) |
+| mime | 0.13 | 0.13 | GPL | [CRAN](https://cran.r-project.org/package=mime) |
+| minqa | 1.2.8 | 1.2.8 | GPL-2 | [CRAN](https://cran.r-project.org/package=minqa) |
+| mirai | not included | 2.7.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=mirai) |
+| mnormt | 2.1.1 | 2.1.2 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/package=mnormt) |
+| mvtnorm | 1.3-3 | 1.5-0 | GPL-2 | [CRAN](https://cran.r-project.org/package=mvtnorm) |
+| nanonext | not included | 1.10.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=nanonext) |
+| nanoparquet | 0.4.2 | 0.5.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=nanoparquet) |
+| nlme | 3.1-164 | 3.1-164 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=nlme) |
+| nloptr | 2.2.1 | 2.2.1 | LGPL (>= 3) | [CRAN](https://cran.r-project.org/package=nloptr) |
+| nnet | 7.3-19 | 7.3-19 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/package=nnet) |
+| numDeriv | 2016.8-1.1 | 2016.8-1.1 | GPL-2 | [CRAN](https://cran.r-project.org/package=numDeriv) |
+| officer | 0.6.10 | 0.7.9 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=officer) |
+| openssl | 2.3.3 | 3.0.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=openssl) |
+| openxlsx | 4.2.8 | 4.2.9 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=openxlsx) |
+| ordinal | 2023.12-4 | 2023.12-4 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=ordinal) |
+| pbapply | 1.7-2 | 1.7-5 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=pbapply) |
+| pbivnorm | 0.6.0 | 0.6.0 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=pbivnorm) |
+| pdftools | 3.5.0 | 3.9.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=pdftools) |
+| pillar | 1.11.0 | 1.11.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=pillar) |
+| pkgconfig | 2.0.3 | 2.0.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=pkgconfig) |
+| prettyunits | 1.2.0 | 1.2.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=prettyunits) |
+| progress | 1.2.3 | 1.2.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=progress) |
+| psych | 2.6.9 | 2.6.9 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=psych) |
+| purrr | 1.0.4 | 1.3.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=purrr) |
+| pwr | 1.3-0 | 1.3-0 | GPL (>= 3) | [CRAN](https://cran.r-project.org/package=pwr) |
+| qpdf | 1.4.1 | 1.4.1 | Apache License 2.0 | [CRAN](https://cran.r-project.org/package=qpdf) |
+| quadprog | 1.5-8 | 1.5-8 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=quadprog) |
+| R6 | 2.6.1 | 2.6.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=R6) |
+| ragg | 1.4.0 | 1.6.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=ragg) |
+| rappdirs | 0.3.3 | 0.3.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=rappdirs) |
+| RColorBrewer | 1.1-3 | 1.1-3 | Apache License 2.0 | [CRAN](https://cran.r-project.org/package=RColorBrewer) |
+| Rcpp | 1.1.0 | 1.1.2 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=Rcpp) |
+| RcppArmadillo | not included | 15.8.1-1 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=RcppArmadillo) |
+| RcppEigen | 0.3.4.0.2 | 0.5.0.1-1 | GPL (>= 2) or file LICENSE | [CRAN](https://cran.r-project.org/package=RcppEigen) |
+| readr | 2.1.5 | 2.2.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=readr) |
+| readxl | 1.4.5 | 1.6.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=readxl) |
+| rematch | 2.0.0 | 2.0.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=rematch) |
+| rlang | 1.3.0 | 1.3.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=rlang) |
+| rmarkdown | 2.29 | 2.33 | GPL-3 | [CRAN](https://cran.r-project.org/package=rmarkdown) |
+| rpart | 4.1.23 | 4.1.23 | GPL-2 or GPL-3 | [CRAN](https://cran.r-project.org/package=rpart) |
+| rstudioapi | 0.17.1 | 0.19.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=rstudioapi) |
+| S7 | 1.0.1 | 1.0.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=S7) |
+| sass | 0.4.10 | 0.5.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=sass) |
+| scales | 1.4.0 | 1.4.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=scales) |
+| seminr | 2.6.0 | 2.6.0 | GPL-3 | [CRAN](https://cran.r-project.org/package=seminr) |
+| semTools | 0.5-7 | 0.5-7 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=semTools) |
+| stringi | 1.8.7 | 1.8.9 | file LICENSE | [CRAN](https://cran.r-project.org/package=stringi) |
+| stringr | 1.5.1 | 1.6.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=stringr) |
+| survival | 3.5-8 | 3.5-8 | LGPL (>= 2) | [CRAN](https://cran.r-project.org/package=survival) |
+| sys | 3.4.3 | 3.4.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=sys) |
+| systemfonts | 1.2.3 | 1.3.6 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=systemfonts) |
+| textshaping | 1.0.1 | 1.1.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=textshaping) |
+| tibble | 3.3.0 | 3.3.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=tibble) |
+| tidyr | 1.3.1 | 1.3.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=tidyr) |
+| tidyselect | 1.2.1 | 1.2.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=tidyselect) |
+| tinytex | 0.57 | 0.62 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=tinytex) |
+| tzdb | 0.5.0 | 0.5.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=tzdb) |
+| ucminf | 1.2.2 | 1.2.3 | GPL (>= 2) | [CRAN](https://cran.r-project.org/package=ucminf) |
+| utf8 | 1.2.6 | 1.2.6 | Apache License (== 2.0) or file LICENSE | [CRAN](https://cran.r-project.org/package=utf8) |
+| uuid | 1.2-1 | 1.2-2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=uuid) |
+| V8 | 6.0.4 | 8.3.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=V8) |
+| vctrs | 0.6.5 | 0.7.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=vctrs) |
+| viridisLite | 0.4.2 | 0.4.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=viridisLite) |
+| visNetwork | 2.1.2 | 2.1.4 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=visNetwork) |
+| vroom | 1.6.5 | 1.7.1 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=vroom) |
+| withr | 3.0.2 | 3.0.3 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=withr) |
+| writexl | 1.5.4 | 2.0.1 | BSD_2_clause + file LICENSE | [CRAN](https://cran.r-project.org/package=writexl) |
+| xfun | 0.52 | 0.64 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=xfun) |
+| xml2 | 1.3.8 | 1.6.0 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=xml2) |
+| yaml | 2.3.10 | 2.3.12 | BSD_3_clause + file LICENSE | [CRAN](https://cran.r-project.org/package=yaml) |
+| zip | 2.3.3 | 3.0.2 | MIT + file LICENSE | [CRAN](https://cran.r-project.org/package=zip) |
+
+## Libraries built into R and the R packages
+
+These libraries are compiled into R or into the R packages named, by CRAN when it builds them. They
+were found in the compiled files of each runtime; the version is shown where the files record it.
+Windows files keep fewer names than macOS ones, so on Windows a library can be built in without being
+found here; Rtools43 (below) lists every library CRAN's Windows builds use.
+
+| Library | macOS (Apple silicon) | Windows (x64) | Licence | Source |
+|---|---|---|---|---|
+| libcurl | 8.14.1, in curl | 7.88.1, 8.14.1, in R, curl | curl (MIT-style) | [source](https://curl.se/download/) |
+| OpenSSL | 3.3.2, in openssl | 3.1.2, 3.1.4, 3.5.10, in R, curl, openssl | Apache-2.0 | [source](https://github.com/openssl/openssl) |
+| zlib | 1.2.5, 1.3.0.1, in igraph, V8 | 1.2.13, 1.3.1, in haven, igraph, openssl, qpdf, ragg, systemfonts, Tcl/Tk, textshaping, writexl, xml2 | Zlib | [source](https://zlib.net/) |
+| bzip2 | in R, grDevices, pdftools, ragg, systemfonts, textshaping | 1.0.8, in R, grDevices, pdftools, ragg, systemfonts, textshaping | bzip2 (BSD-style) | [source](https://sourceware.org/bzip2/) |
+| xz (liblzma) | in R, grDevices, ragg | in grDevices, ragg | 0BSD | [source](https://tukaani.org/xz/) |
+| PCRE2 | 10.42, in R, grDevices | 10.42, in R | BSD-3-Clause | [source](https://github.com/PCRE2Project/pcre2) |
+| TRE | in R | not found | BSD-2-Clause | part of R's source |
+| ICU | 71, in stringi | 73, 74, in R, stringi | Unicode licence (ICU) | [source](https://github.com/unicode-org/icu) |
+| FreeType | in R, grDevices, pdftools, ragg, systemfonts, textshaping | in grDevices, pdftools | FreeType License (FTL) or GPL-2.0 | [source](https://freetype.org/) |
+| HarfBuzz | in R, grDevices, ragg, systemfonts, textshaping | in textshaping | MIT | [source](https://github.com/harfbuzz/harfbuzz) |
+| FriBidi | in R, grDevices, textshaping | not found | LGPL-2.1-or-later | [source](https://github.com/fribidi/fribidi) |
+| Pango | in R, grDevices | in grDevices | LGPL-2.1-or-later | [source](https://gitlab.gnome.org/GNOME/pango) |
+| GLib | in R, grDevices | not found | LGPL-2.1-or-later | [source](https://gitlab.gnome.org/GNOME/glib) |
+| cairo | 1.17.6, in R, grDevices | in grDevices | LGPL-2.1 or MPL-1.1 | [source](https://cairographics.org/) |
+| pixman | 0.42.2, in R, grDevices | in grDevices | MIT | [source](https://gitlab.freedesktop.org/pixman/pixman) |
+| Fontconfig | in R, grDevices, pdftools | in grDevices | Fontconfig (MIT-style) | [source](https://gitlab.freedesktop.org/fontconfig/fontconfig) |
+| Expat | in R, grDevices, pdftools | not found | MIT | [source](https://github.com/libexpat/libexpat) |
+| libpng | 1.6.39, 1.6.40, 1.6.44, in R, grDevices, pdftools, ragg, systemfonts, textshaping | 1.6.40, in grDevices, pdftools, ragg, systemfonts, textshaping | libpng License | [source](http://www.libpng.org/pub/png/libpng.html) |
+| libjpeg-turbo | in R, grDevices, pdftools, qpdf, ragg | 3.0.0, in pdftools | IJG, BSD-3-Clause and Zlib | [source](https://github.com/libjpeg-turbo/libjpeg-turbo) |
+| libtiff | 4.5.0, in R, grDevices, pdftools, ragg | 4.5.1, in grDevices, pdftools, ragg | libtiff (BSD-style) | [source](https://gitlab.com/libtiff/libtiff) |
+| libwebp | in R, grDevices, ragg | in grDevices, ragg | BSD-3-Clause | [source](https://chromium.googlesource.com/webm/libwebp) |
+| Little CMS (lcms2) | in pdftools | 2.15, in pdftools | MIT | [source](https://github.com/mm2/Little-CMS) |
+| OpenJPEG | in pdftools | in pdftools | BSD-2-Clause | [source](https://github.com/uclouvain/openjpeg) |
+| Poppler | in pdftools | in pdftools | GPL-2.0-or-later | [source](https://poppler.freedesktop.org/) |
+| qpdf | in qpdf | 11.7.0, in qpdf | Apache-2.0 | [source](https://github.com/qpdf/qpdf) |
+| V8 (JavaScript engine) | 12.7.224.16, in V8 | 11.9.169.6, in V8 | BSD-3-Clause | [source](https://chromium.googlesource.com/v8/v8) |
+| ReadStat | in haven | in haven | MIT | [source](https://github.com/WizardMac/ReadStat) |
+| NLopt | in nloptr | in nloptr | LGPL-2.1-or-later (parts MIT) | [source](https://github.com/stevengj/nlopt) |
+| miniz | in nanoparquet, zip | in nanoparquet, zip | MIT | [source](https://github.com/richgel999/miniz) |
+| Zstandard | in nanoparquet, pdftools, ragg | in R, grDevices, nanoparquet, ragg | BSD-3-Clause or GPL-2.0 | [source](https://github.com/facebook/zstd) |
+
+## How R was built, and files copied beside it
+
+### macOS (Apple silicon), as in Statoryo 0.3.0-beta.2
+
+R 4.3.3 is CRAN's build for macOS ([R-4.3.3-arm64.pkg](https://cran.r-project.org/bin/macosx/big-sur-arm64/base/)), and the R packages are CRAN's macOS builds. A few packages CRAN no longer builds for R 4.3 at the version the engine needs are compiled from CRAN's source. The libraries listed above come inside CRAN's builds, which use CRAN's macOS libraries ([mac.r-project.org](https://mac.r-project.org/bin/), build recipes in [R-macos/recipes](https://github.com/R-macos/recipes)).
+
+| Part | Licence | Source |
+|---|---|---|
+| GCC run-time libraries (libgfortran, libgcc_s, libquadmath), in R/lib | GPL-3.0 with the GCC Runtime Library Exception; libquadmath LGPL-2.1 | [GCC](https://gcc.gnu.org/) (CRAN's build: [mac.r-project.org/tools](https://mac.r-project.org/tools/)) |
+| LLVM OpenMP run-time (libomp), in R/lib | Apache-2.0 WITH LLVM-exception | [llvm-project](https://github.com/llvm/llvm-project/tree/main/openmp) |
+| Tcl/Tk (libtcl8.6.dylib, libtk8.6.dylib), in lib | Tcl/Tk License (BSD-style) | [tcl.tk](https://www.tcl.tk/software/tcltk/) |
+
+### Windows (x64), as in Statoryo 0.3.0-beta.1
+
+R 4.3.3 is CRAN's build for Windows ([R-4.3.3-win.exe](https://cran.r-project.org/bin/windows/base/old/4.3.3/)), and the R packages are CRAN's Windows builds; a few CRAN no longer builds for R 4.3 at the version the engine needs are compiled from CRAN's source with the same tools. CRAN builds them with Rtools43, whose compilers and libraries (the libraries listed above) are published with their sources at [Rtools43](https://cran.r-project.org/bin/windows/Rtools/rtools43/rtools.html).
+
+| Part | Licence | Source |
+|---|---|---|
+| GCC run-time (built into R and the packages) | GPL-3.0 with the GCC Runtime Library Exception | [GCC](https://gcc.gnu.org/) |
+| MinGW-w64 run-time (built into R and the packages) | ZPL-2.1 and public domain | [mingw-w64](https://www.mingw-w64.org/) |
+| Tcl/Tk 8.6, in R/Tcl | Tcl/Tk License (BSD-style) | [tcl.tk](https://www.tcl.tk/software/tcltk/) |
 
 ## Quarto and the tools it bundles
 
@@ -181,93 +235,50 @@ Source: [R-4.3.3.tar.gz](https://cran.r-project.org/src/base/R-4/R-4.3.3.tar.gz)
 
 Quarto's own notices are in the installed app, in `runtime/quarto/share/COPYRIGHT` and `COPYING.md`.
 
-## System libraries (Linux)
+## The desktop program
 
-R on Linux loads these libraries, copied beside it from Ubuntu 24.04. Each comes from the Ubuntu
-source package named, under that package's licence.
+Statoryo's desktop program is built with [Tauri](https://tauri.app/) and the Rust crates and JavaScript
+packages below, each under the licence shown (as in the current version's source). Their source code and full licence texts are on
+[crates.io](https://crates.io/) and [npm](https://www.npmjs.com/) under the same name and version. The
+program shows its pages with the system's web view (WebKit on macOS, Microsoft Edge WebView2 on
+Windows), which is part of the operating system and not included.
 
-| Ubuntu source package | Libraries |
-|---|---|
-| [brotli 1.1.0-2ubuntu0.1](https://launchpad.net/ubuntu/+source/brotli/1.1.0-2ubuntu0.1) | libbrotlicommon.so.1, libbrotlidec.so.1, libbrotlienc.so.1 |
-| [bzip2 1.0.8-5.1ubuntu0.1](https://launchpad.net/ubuntu/+source/bzip2/1.0.8-5.1ubuntu0.1) | libbz2.so.1.0 |
-| [c-ares 1.27.0-1.0ubuntu1.1](https://launchpad.net/ubuntu/+source/c-ares/1.27.0-1.0ubuntu1.1) | libcares.so.2 |
-| [cairo 1.18.0-3build1](https://launchpad.net/ubuntu/+source/cairo/1.18.0-3build1) | libcairo.so.2 |
-| [curl 8.5.0-2ubuntu10.16](https://launchpad.net/ubuntu/+source/curl/8.5.0-2ubuntu10.16) | libcurl-gnutls.so.4, libcurl.so.4 |
-| [cyrus-sasl2 2.1.28+dfsg1-5ubuntu3.1](https://launchpad.net/ubuntu/+source/cyrus-sasl2/2.1.28+dfsg1-5ubuntu3.1) | libsasl2.so.2 |
-| [e2fsprogs 1.47.0-2.4~exp1ubuntu4.1](https://launchpad.net/ubuntu/+source/e2fsprogs/1.47.0-2.4~exp1ubuntu4.1) | libcom_err.so.2 |
-| [expat 2.6.1-2ubuntu0.6](https://launchpad.net/ubuntu/+source/expat/2.6.1-2ubuntu0.6) | libexpat.so.1 |
-| [fontconfig 2.15.0-1.1ubuntu2](https://launchpad.net/ubuntu/+source/fontconfig/2.15.0-1.1ubuntu2) | libfontconfig.so.1 |
-| [freetype 2.13.2+dfsg-1ubuntu0.2](https://launchpad.net/ubuntu/+source/freetype/2.13.2+dfsg-1ubuntu0.2) | libfreetype.so.6 |
-| [fribidi 1.0.13-3build1](https://launchpad.net/ubuntu/+source/fribidi/1.0.13-3build1) | libfribidi.so.0 |
-| [gcc-14 14.2.0-4ubuntu2~24.04.1](https://launchpad.net/ubuntu/+source/gcc-14/14.2.0-4ubuntu2~24.04.1) | libgfortran.so.5, libgomp.so.1, libstdc++.so.6 |
-| [glib2.0 2.80.0-6ubuntu3.10](https://launchpad.net/ubuntu/+source/glib2.0/2.80.0-6ubuntu3.10) | libgio-2.0.so.0, libglib-2.0.so.0, libgmodule-2.0.so.0, libgobject-2.0.so.0 |
-| [gmp 2:6.3.0+dfsg-2ubuntu6.1](https://launchpad.net/ubuntu/+source/gmp/2:6.3.0+dfsg-2ubuntu6.1) | libgmp.so.10 |
-| [gnutls28 3.8.3-1.1ubuntu3.6](https://launchpad.net/ubuntu/+source/gnutls28/3.8.3-1.1ubuntu3.6) | libgnutls.so.30 |
-| [graphite2 1.3.14-2ubuntu0.24.04.1](https://launchpad.net/ubuntu/+source/graphite2/1.3.14-2ubuntu0.24.04.1) | libgraphite2.so.3 |
-| [harfbuzz 8.3.0-2ubuntu0.1](https://launchpad.net/ubuntu/+source/harfbuzz/8.3.0-2ubuntu0.1) | libharfbuzz.so.0 |
-| [icu 74.2-1ubuntu3.3](https://launchpad.net/ubuntu/+source/icu/74.2-1ubuntu3.3) | libicudata.so.74, libicui18n.so.74, libicuuc.so.74 |
-| [jbigkit 2.1-6.1ubuntu2](https://launchpad.net/ubuntu/+source/jbigkit/2.1-6.1ubuntu2) | libjbig.so.0 |
-| [keyutils 1.6.3-3build1](https://launchpad.net/ubuntu/+source/keyutils/1.6.3-3build1) | libkeyutils.so.1 |
-| [krb5 1.20.1-6ubuntu2.10](https://launchpad.net/ubuntu/+source/krb5/1.20.1-6ubuntu2.10) | libgssapi_krb5.so.2, libk5crypto.so.3, libkrb5.so.3, libkrb5support.so.0 |
-| [lapack 3.12.0-3build1.1](https://launchpad.net/ubuntu/+source/lapack/3.12.0-3build1.1) | libblas.so.3, liblapack.so.3 |
-| [lcms2 2.14-2ubuntu0.1](https://launchpad.net/ubuntu/+source/lcms2/2.14-2ubuntu0.1) | liblcms2.so.2 |
-| [lerc 4.0.0+ds-4ubuntu2](https://launchpad.net/ubuntu/+source/lerc/4.0.0+ds-4ubuntu2) | libLerc.so.4 |
-| [libbsd 0.12.1-1build1.1](https://launchpad.net/ubuntu/+source/libbsd/0.12.1-1build1.1) | libbsd.so.0 |
-| [libdatrie 0.2.13-3build1](https://launchpad.net/ubuntu/+source/libdatrie/0.2.13-3build1) | libdatrie.so.1 |
-| [libdeflate 1.19-1build1.1](https://launchpad.net/ubuntu/+source/libdeflate/1.19-1build1.1) | libdeflate.so.0 |
-| [libffi 3.4.6-1build1](https://launchpad.net/ubuntu/+source/libffi/3.4.6-1build1) | libffi.so.8 |
-| [libice 2:1.0.10-1build3](https://launchpad.net/ubuntu/+source/libice/2:1.0.10-1build3) | libICE.so.6 |
-| [libidn2 2.3.7-2build1.1](https://launchpad.net/ubuntu/+source/libidn2/2.3.7-2build1.1) | libidn2.so.0 |
-| [libjpeg-turbo 2.1.5-2ubuntu2](https://launchpad.net/ubuntu/+source/libjpeg-turbo/2.1.5-2ubuntu2) | libjpeg.so.8 |
-| [libmd 1.1.0-2build1.1](https://launchpad.net/ubuntu/+source/libmd/1.1.0-2build1.1) | libmd.so.0 |
-| [libpng1.6 1.6.43-5ubuntu0.7](https://launchpad.net/ubuntu/+source/libpng1.6/1.6.43-5ubuntu0.7) | libpng16.so.16 |
-| [libpsl 0.21.2-1.1build1](https://launchpad.net/ubuntu/+source/libpsl/0.21.2-1.1build1) | libpsl.so.5 |
-| [libselinux 3.5-2ubuntu2.1](https://launchpad.net/ubuntu/+source/libselinux/3.5-2ubuntu2.1) | libselinux.so.1 |
-| [libsm 2:1.2.3-1build3](https://launchpad.net/ubuntu/+source/libsm/2:1.2.3-1build3) | libSM.so.6 |
-| [libssh 0.10.6-2ubuntu0.5](https://launchpad.net/ubuntu/+source/libssh/0.10.6-2ubuntu0.5) | libssh.so.4 |
-| [libtasn1-6 4.19.0-3ubuntu0.24.04.2](https://launchpad.net/ubuntu/+source/libtasn1-6/4.19.0-3ubuntu0.24.04.2) | libtasn1.so.6 |
-| [libthai 0.1.29-2build1](https://launchpad.net/ubuntu/+source/libthai/0.1.29-2build1) | libthai.so.0 |
-| [libtirpc 1.3.4+ds-1.1build1](https://launchpad.net/ubuntu/+source/libtirpc/1.3.4+ds-1.1build1) | libtirpc.so.3 |
-| [libunistring 1.1-2build1.1](https://launchpad.net/ubuntu/+source/libunistring/1.1-2build1.1) | libunistring.so.5 |
-| [libuv1 1.48.0-1.1build1](https://launchpad.net/ubuntu/+source/libuv1/1.48.0-1.1build1) | libuv.so.1 |
-| [libwebp 1.3.2-0.4build3](https://launchpad.net/ubuntu/+source/libwebp/1.3.2-0.4build3) | libsharpyuv.so.0, libwebp.so.7 |
-| [libx11 2:1.8.7-1ubuntu0.1](https://launchpad.net/ubuntu/+source/libx11/2:1.8.7-1ubuntu0.1) | libX11.so.6 |
-| [libxau 1:1.0.9-1build6](https://launchpad.net/ubuntu/+source/libxau/1:1.0.9-1build6) | libXau.so.6 |
-| [libxcb 1.15-1ubuntu2](https://launchpad.net/ubuntu/+source/libxcb/1.15-1ubuntu2) | libxcb-render.so.0, libxcb-shm.so.0, libxcb.so.1 |
-| [libxdmcp 1:1.1.3-0ubuntu6](https://launchpad.net/ubuntu/+source/libxdmcp/1:1.1.3-0ubuntu6) | libXdmcp.so.6 |
-| [libxext 2:1.3.4-1build2](https://launchpad.net/ubuntu/+source/libxext/2:1.3.4-1build2) | libXext.so.6 |
-| [libxml2 2.9.14+dfsg-1.3ubuntu3.10](https://launchpad.net/ubuntu/+source/libxml2/2.9.14+dfsg-1.3ubuntu3.10) | libxml2.so.2 |
-| [libxrender 1:0.9.10-1.1build1](https://launchpad.net/ubuntu/+source/libxrender/1:0.9.10-1.1build1) | libXrender.so.1 |
-| [libxss 1:1.2.3-1build3](https://launchpad.net/ubuntu/+source/libxss/1:1.2.3-1build3) | libXss.so.1 |
-| [libxt 1:1.2.1-1.2build1](https://launchpad.net/ubuntu/+source/libxt/1:1.2.1-1.2build1) | libXt.so.6 |
-| [libzstd 1.5.5+dfsg2-2ubuntu0.1](https://launchpad.net/ubuntu/+source/libzstd/1.5.5+dfsg2-2ubuntu0.1) | libzstd.so.1 |
-| [ncurses 6.4+20240113-1ubuntu2.2](https://launchpad.net/ubuntu/+source/ncurses/6.4+20240113-1ubuntu2.2) | libtinfo.so.6 |
-| [nettle 3.9.1-2.2build1.1](https://launchpad.net/ubuntu/+source/nettle/3.9.1-2.2build1.1) | libhogweed.so.6, libnettle.so.8 |
-| [nghttp2 1.59.0-1ubuntu0.5](https://launchpad.net/ubuntu/+source/nghttp2/1.59.0-1ubuntu0.5) | libnghttp2.so.14 |
-| [nlopt 2.7.1-5build2](https://launchpad.net/ubuntu/+source/nlopt/2.7.1-5build2) | libnlopt.so.0 |
-| [nodejs 18.19.1+dfsg-6ubuntu5](https://launchpad.net/ubuntu/+source/nodejs/18.19.1+dfsg-6ubuntu5) | libnode.so.109 |
-| [nspr 2:4.35-1.1build1](https://launchpad.net/ubuntu/+source/nspr/2:4.35-1.1build1) | libnspr4.so, libplc4.so, libplds4.so |
-| [nss 2:3.98-1ubuntu0.3](https://launchpad.net/ubuntu/+source/nss/2:3.98-1ubuntu0.3) | libnss3.so, libnssutil3.so, libsmime3.so |
-| [openjpeg2 2.5.0-2ubuntu0.5](https://launchpad.net/ubuntu/+source/openjpeg2/2.5.0-2ubuntu0.5) | libopenjp2.so.7 |
-| [openldap 2.6.10+dfsg-0ubuntu0.24.04.1](https://launchpad.net/ubuntu/+source/openldap/2.6.10+dfsg-0ubuntu0.24.04.1) | liblber.so.2, libldap.so.2 |
-| [openssl 3.0.13-0ubuntu3.18](https://launchpad.net/ubuntu/+source/openssl/3.0.13-0ubuntu3.18) | libcrypto.so.3, libssl.so.3 |
-| [p11-kit 0.25.3-4ubuntu2.2](https://launchpad.net/ubuntu/+source/p11-kit/0.25.3-4ubuntu2.2) | libp11-kit.so.0 |
-| [pango1.0 1.52.1+ds-1ubuntu0.24.04.1](https://launchpad.net/ubuntu/+source/pango1.0/1.52.1+ds-1ubuntu0.24.04.1) | libpango-1.0.so.0, libpangocairo-1.0.so.0, libpangoft2-1.0.so.0 |
-| [pcre2 10.42-4ubuntu2.2](https://launchpad.net/ubuntu/+source/pcre2/10.42-4ubuntu2.2) | libpcre2-8.so.0 |
-| [pixman 0.42.2-1build1](https://launchpad.net/ubuntu/+source/pixman/0.42.2-1build1) | libpixman-1.so.0 |
-| [poppler 24.02.0-1ubuntu9.11](https://launchpad.net/ubuntu/+source/poppler/24.02.0-1ubuntu9.11) | libpoppler-cpp.so.0, libpoppler.so.134 |
-| [qpdf 11.9.0-1.1ubuntu0.1](https://launchpad.net/ubuntu/+source/qpdf/11.9.0-1.1ubuntu0.1) | libqpdf.so.29 |
-| [readline 8.2-4build1](https://launchpad.net/ubuntu/+source/readline/8.2-4build1) | libreadline.so.8 |
-| [rtmpdump 2.4+20151223.gitfa8646d.1-2build7](https://launchpad.net/ubuntu/+source/rtmpdump/2.4+20151223.gitfa8646d.1-2build7) | librtmp.so.1 |
-| [tcl8.6 8.6.14+dfsg-1build1](https://launchpad.net/ubuntu/+source/tcl8.6/8.6.14+dfsg-1build1) | libtcl8.6.so |
-| [tiff 4.5.1+git230720-4ubuntu2.7](https://launchpad.net/ubuntu/+source/tiff/4.5.1+git230720-4ubuntu2.7) | libtiff.so.6 |
-| [tk8.6 8.6.14-1build1](https://launchpad.net/ubuntu/+source/tk8.6/8.6.14-1build1) | libtk8.6.so |
-| [util-linux 2.39.3-9ubuntu6.7](https://launchpad.net/ubuntu/+source/util-linux/2.39.3-9ubuntu6.7) | libblkid.so.1, libmount.so.1, libuuid.so.1 |
-| [xft 2.3.6-1build1](https://launchpad.net/ubuntu/+source/xft/2.3.6-1build1) | libXft.so.2 |
-| [xz-utils 5.6.1+really5.4.5-1ubuntu0.4](https://launchpad.net/ubuntu/+source/xz-utils/5.6.1+really5.4.5-1ubuntu0.4) | liblzma.so.5 |
-| [zlib 1:1.3.dfsg-3.1ubuntu2.3](https://launchpad.net/ubuntu/+source/zlib/1:1.3.dfsg-3.1ubuntu2.3) | libz.so.1 |
+### Rust crates (379)
 
-## The desktop app
+- **Apache-2.0 OR MIT** (217): ahash 0.8.17, allocator-api2 0.2.22, anyhow 1.0.105, apple-native-keyring-store 1.0.3 (macOS (Apple silicon) only), async-compression 0.4.54, atomic-waker 1.1.2, base64 0.23.1, bit-set 0.11.1, bit-set 0.8.0, bit-vec 0.10.2, bit-vec 0.8.0, bitflags 2.13.2, block-buffer 0.12.3, bytecount 0.6.9, camino 1.2.6, cargo-platform 0.3.3, cfg-if 1.0.5, chrono 0.4.46, cmov 0.5.4, compression-codecs 0.4.49, compression-core 0.4.34, const-oid 0.10.3, cookie 0.18.4, core-foundation 0.10.1 (macOS (Apple silicon) only), core-foundation-sys 0.8.7 (macOS (Apple silicon) only), core-graphics 0.25.0 (macOS (Apple silicon) only), core-graphics-types 0.2.0 (macOS (Apple silicon) only), cpufeatures 0.3.2, crc32fast 1.5.6, crossbeam-channel 0.5.17, crossbeam-utils 0.8.23, crypto-common 0.2.2, ctor 1.0.15, ctutils 0.4.9, deranged 0.5.9, digest 0.11.3, dirs 7.0.0, dirs-sys 0.5.0, displaydoc 0.2.7, dtoa 1.0.11, dyn-clone 1.0.20, email_address 0.2.10, embed_plist 1.2.2 (macOS (Apple silicon) only), equivalent 1.0.3, erased-serde 0.4.12, errno 0.3.15 (macOS (Apple silicon) only), fallible-iterator 0.3.0, fallible-streaming-iterator 0.1.9, fastrand 2.5.0, fdeflate 0.3.7, filetime 0.2.30 (macOS (Apple silicon) only), flate2 1.1.11, fnv 1.0.7, foreign-types 0.5.0 (macOS (Apple silicon) only), foreign-types-macros 0.2.4 (macOS (Apple silicon) only), foreign-types-shared 0.3.1 (macOS (Apple silicon) only), form_urlencoded 1.2.3, futures-channel 0.3.34, futures-core 0.3.34, futures-macro 0.3.34, futures-sink 0.3.34, futures-task 0.3.34, futures-util 0.3.34, getrandom 0.2.17, getrandom 0.3.4, getrandom 0.4.4, glob 0.3.4, half 2.7.1, hashbrown 0.12.3, hashbrown 0.17.2, hashlink 0.12.3, heck 0.5.0, hmac 0.13.0, html5ever 0.40.1, http 1.6.0, httparse 1.10.1, httpdate 1.0.4, hybrid-array 0.4.16, iana-time-zone 0.1.65 (macOS (Apple silicon) only), ident_case 1.0.1, idna 1.1.0, idna_adapter 1.2.2, indexmap 1.9.3, indexmap 2.15.0, ipnet 2.12.3, itoa 1.0.19, json-patch 5.0.0, jsonptr 0.8.2, keyboard-types 0.8.3, keyring 4.2.0, keyring-core 1.1.0, lexical-core 1.0.6, lexical-parse-float 1.0.6, lexical-parse-integer 1.0.6, lexical-util 1.0.7, lexical-write-float 1.0.6, lexical-write-integer 1.0.6, libc 0.2.191, lock_api 0.4.14, log 0.4.35, markup5ever 0.40.0, mime 0.3.18, muda 0.22.3, num-bigint 0.4.8, num-bigint 0.5.1, num-cmp 0.1.0, num-complex 0.4.6, num-conv 0.2.2, num-integer 0.1.47, num-traits 0.2.19, once_cell 1.21.4, osakit 0.3.1 (macOS (Apple silicon) only), parking_lot 0.12.5, parking_lot_core 0.9.12, percent-encoding 2.3.2, pin-project-lite 0.2.19, png 0.18.1, powerfmt 0.2.1, proc-macro-crate 3.5.0, proc-macro2 1.0.107, quote 1.0.47, ref-cast 1.0.27, ref-cast-impl 1.0.27, regex 1.13.2, regex-automata 0.4.19, regex-syntax 0.8.12, regress 0.12.0, reqwest 0.13.5, rustc-hash 2.1.5, rustls-pki-types 1.16.0, rustls-platform-verifier 0.7.1, scopeguard 1.2.0, security-framework 3.7.0 (macOS (Apple silicon) only), security-framework-sys 2.17.0 (macOS (Apple silicon) only), semver 1.0.28, seq-macro 0.3.6, serde 1.0.230, serde-untagged 0.1.9, serde_core 1.0.230, serde_derive 1.0.230, serde_derive_internals 0.29.1, serde_json 1.0.157, serde_path_to_error 0.1.20, serde_repr 0.1.21, serde_spanned 1.1.3, serde_with 3.25.0, serde_with_macros 3.25.0, serialize-to-javascript 0.1.2, serialize-to-javascript-impl 0.1.2, servo_arc 0.5.0, sha2 0.11.3, siphasher 1.0.5, smallvec 1.16.6, socket2 0.6.7, stable_deref_trait 1.2.1, string_cache 0.11.0, syn 2.0.119, syn 3.0.10, system-configuration 0.8.0 (macOS (Apple silicon) only), system-configuration-sys 0.6.0 (macOS (Apple silicon) only), tar 0.4.47 (macOS (Apple silicon) only), tauri 2.13.1, tauri-codegen 2.8.1, tauri-macros 2.8.1, tauri-plugin-dialog 2.9.0, tauri-plugin-fs 2.8.0, tauri-plugin-updater 2.14.1, tauri-runtime 2.13.1, tauri-runtime-wry 2.14.0, tauri-utils 2.11.1, tempfile 3.27.0, tendril 0.5.1, thiserror 2.0.21, thiserror-impl 2.0.21, time 0.3.55, time-core 0.1.9, time-macros 0.2.32, tokio-rustls 0.26.6, toml 1.2.3+spec-1.1.0, toml_datetime 1.1.3+spec-1.1.0, toml_edit 0.25.22+spec-1.1.0, toml_parser 1.1.7+spec-1.1.0, toml_writer 1.2.0+spec-1.1.0, typed-path 0.13.0 (Windows (x64) only), typeid 1.0.3, typenum 1.20.1, unicode-segmentation 1.14.0 (Windows (x64) only), url 2.5.9, utf8_iter 1.1.0, utf_types 1.0.0, uuid 1.29.3, web-time 1.1.0, web_atoms 0.3.0, window-vibrancy 0.8.1, windows 0.62.2 (Windows (x64) only), windows-collections 0.3.2 (Windows (x64) only), windows-core 0.62.2 (Windows (x64) only), windows-future 0.3.2 (Windows (x64) only), windows-implement 0.60.2 (Windows (x64) only), windows-interface 0.59.3 (Windows (x64) only), windows-link 0.101.0 (Windows (x64) only), windows-link 0.2.1 (Windows (x64) only), windows-native-keyring-store 1.1.0 (Windows (x64) only), windows-numerics 0.3.1 (Windows (x64) only), windows-registry 0.101.0 (Windows (x64) only), windows-result 0.101.0 (Windows (x64) only), windows-result 0.4.1 (Windows (x64) only), windows-strings 0.101.0 (Windows (x64) only), windows-strings 0.5.1 (Windows (x64) only), windows-sys 0.101.0 (Windows (x64) only), windows-sys 0.61.2 (Windows (x64) only), windows-threading 0.2.1 (Windows (x64) only), windows-version 0.1.7 (Windows (x64) only), wry 0.58.2, xattr 1.7.0 (macOS (Apple silicon) only), zeroize 1.9.2, zeroize_derive 1.5.0 (Windows (x64) only)
+- **MIT** (74): atoi 3.1.1, block2 0.6.2 (macOS (Apple silicon) only), bytes 1.12.2, cargo_metadata 0.23.1, cfb 0.14.0, darling 0.24.1, darling_core 0.24.1, darling_macro 0.24.1, data-encoding 2.11.1, derive_more 2.1.1, derive_more-impl 2.1.1, dom_query 0.30.0, fancy-regex 0.20.2, fluent-uri 0.4.1, http-body 1.1.0, http-body-util 0.1.5, hyper 1.13.1, hyper-util 0.1.22, ico 0.6.0, infer 0.22.0, jsonschema 0.64.1, jsonschema-macros 0.64.1, jsonschema-macros-core 0.64.1, jsonschema-regex 0.64.1, jsonschema-value 0.64.1, libm 0.2.16, libsqlite3-sys 0.41.0, micromap 0.3.0, minisign-verify 0.3.2, mio 1.2.6, new_debug_unreachable 1.0.6, objc2 0.6.5 (macOS (Apple silicon) only), objc2-encode 4.1.0 (macOS (Apple silicon) only), objc2-foundation 0.3.2 (macOS (Apple silicon) only), outref 0.5.2, phf 0.14.0, phf_generator 0.14.0, phf_macros 0.14.0, phf_shared 0.14.0, plist 1.10.5, precomputed-hash 0.1.1, quick-xml 0.42.0, referencing 0.64.1, rfd 0.18.0, rusqlite 0.44.0, schemars 0.8.22, schemars_derive 0.8.22, simd-adler32 0.3.10, slab 0.4.12, strsim 0.11.1, strum 0.28.0, strum_macros 0.28.0, synstructure 0.14.0, tokio 1.54.2, tokio-macros 2.7.2, tokio-util 0.7.20, tower 0.5.3, tower-http 0.6.11, tower-layer 0.3.3, tower-service 0.3.3, tracing 0.1.45, tracing-core 0.1.37, try-lock 0.2.5, twox-hash 2.1.5, urlpattern 0.6.0, uuid-simd 0.8.0, vsimd 0.8.0, want 0.3.2, webview2-com 0.39.1 (Windows (x64) only), webview2-com-macros 0.8.1 (Windows (x64) only), webview2-com-sys 0.39.1 (Windows (x64) only), winnow 1.0.5, zip 9.10.1 (Windows (x64) only), zmij 1.0.23
+- **Apache-2.0** (22): anthropic 0.4.0, anthropic-wire-derive 0.1.0, arrow-buffer 60.2.0, arrow-cast 60.2.0, arrow-cmp 60.2.0, arrow-data 60.2.0, arrow-ipc 60.2.0, arrow-ord 60.2.0, arrow-schema 60.2.0, arrow-select 60.2.0, codespace 0.1.1, flatbuffers 25.12.19, json-serde 1.1.1, parquet 60.2.0, serde_tokenstream 0.3.0, sync_wrapper 1.0.3, tao 0.38.0, typespace 0.2.0, typify 0.11.0, typify-impl 0.11.0, typify-macro 0.11.0, unicode-general-category 1.1.0
+- **Unicode-3.0** (18): icu_collections 2.4.0, icu_locale_core 2.4.0, icu_normalizer 2.4.0, icu_normalizer_data 2.4.0, icu_properties 2.4.0, icu_properties_data 2.4.0, icu_provider 2.4.0, litemap 0.8.3, potential_utf 0.1.6, tinystr 0.8.5, writeable 0.6.4, yoke 0.8.4, yoke-derive 0.8.4, zerofrom 0.1.8, zerofrom-derive 0.1.8, zerotrie 0.2.5, zerovec 0.11.9, zerovec-derive 0.11.7
+- **Apache-2.0 OR MIT OR Zlib** (11): dispatch2 0.3.1 (macOS (Apple silicon) only), miniz_oxide 0.8.9, miniz_oxide 0.9.1, objc2-app-kit 0.3.2 (macOS (Apple silicon) only), objc2-core-foundation 0.3.2 (macOS (Apple silicon) only), objc2-exception-helper 0.1.1 (macOS (Apple silicon) only), objc2-osa-kit 0.3.2 (macOS (Apple silicon) only), objc2-quartz-core 0.3.2 (macOS (Apple silicon) only), objc2-uniform-type-identifiers 0.3.2 (macOS (Apple silicon) only), objc2-web-kit 0.3.2 (macOS (Apple silicon) only), raw-window-handle 0.6.2
+- **MIT OR Unlicense** (6): aho-corasick 1.1.5, byteorder 1.5.1, memchr 2.8.4, same-file 1.0.6, walkdir 2.5.1, winapi-util 0.1.11 (Windows (x64) only)
+- **MPL-2.0** (6): cssparser 0.38.0, cssparser-macros 0.7.1, dtoa-short 0.3.5, option-ext 0.2.0, selectors 0.41.0, version-ranges 0.1.3
+- **BSD-3-Clause** (4): alloc-no-stdlib 3.0.0, alloc-stdlib 0.3.0, snap 1.1.2, subtle 2.6.1
+- **Apache-2.0 AND MIT** (2): arrow-array 60.2.0, dpi 0.1.2
+- **Apache-2.0 OR BSD-2-Clause OR MIT** (2): zerocopy 0.8.66, zerocopy-derive 0.8.66
+- **Apache-2.0 OR CC0-1.0 OR MIT-0** (2): constant_time_eq 0.6.2 (Windows (x64) only), dunce 1.0.5
+- **Apache-2.0 OR ISC OR MIT** (2): hyper-rustls 0.27.11, rustls 0.23.49
+- **ISC** (2): rustls-webpki 0.103.17, untrusted 0.9.0
+- **(MIT OR Apache-2.0) AND Unicode-3.0** (1): unicode-ident 1.0.27
+- **0BSD OR Apache-2.0 OR MIT** (1): adler2 2.0.1
+- **Apache-2.0 AND ISC** (1): ring 0.17.14
+- **Apache-2.0 OR BSL-1.0** (1): ryu 1.0.23
+- **Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT** (1): rustix 1.1.6 (macOS (Apple silicon) only)
+- **BSD-3-Clause AND MIT** (1): brotli 9.1.6
+- **BSD-3-Clause OR MIT** (1): brotli-decompressor 6.4.2
+- **ISC AND (Apache-2.0 OR ISC)** (1): aws-lc-rs 1.20.0
+- **ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)** (1): aws-lc-sys 0.48.0
+- **MIT-0** (1): borrow-or-share 0.2.4
+- **Zlib** (1): foldhash 0.2.0
 
-Statoryo's desktop program is built with Tauri and other open-source Rust and JavaScript libraries,
-under the MIT, Apache-2.0 and similar permissive licences.
+### JavaScript packages (106)
+
+- **MIT** (87): @babel/runtime 7.29.20, @floating-ui/core 1.8.1, @floating-ui/dom 1.8.1, @floating-ui/react-dom 2.1.10, @floating-ui/utils 0.2.13, @radix-ui/react-arrow 1.1.21, @radix-ui/react-collection 1.2.4, @radix-ui/react-compose-refs 1.1.7, @radix-ui/react-context 1.3.2, @radix-ui/react-dialog 1.3.6, @radix-ui/react-direction 1.2.2, @radix-ui/react-dismissable-layer 1.2.5, @radix-ui/react-dropdown-menu 2.3.1, @radix-ui/react-focus-guards 1.2.2, @radix-ui/react-focus-scope 1.3.5, @radix-ui/react-id 1.1.7, @radix-ui/react-menu 2.3.1, @radix-ui/react-popper 1.5.1, @radix-ui/react-portal 1.3.1, @radix-ui/react-presence 1.1.15, @radix-ui/react-primitive 2.2.4, @radix-ui/react-roving-focus 1.2.6, @radix-ui/react-slot 1.5.4, @radix-ui/react-tabs 1.2.6, @radix-ui/react-tooltip 1.5.1, @radix-ui/react-use-callback-ref 1.1.7, @radix-ui/react-use-controllable-state 1.3.4, @radix-ui/react-use-effect-event 0.0.7, @radix-ui/react-use-is-hydrated 0.1.5, @radix-ui/react-use-layout-effect 1.1.6, @radix-ui/react-use-size 1.1.8, @radix-ui/react-visually-hidden 1.2.17, @radix-ui/utils 0.0.6, @tanstack/query-core 5.108.8, @tanstack/react-query 5.108.8, @tanstack/react-virtual 3.15.4, @tanstack/virtual-core 3.22.2, @types/d3-color 3.1.3, @types/d3-drag 3.0.7, @types/d3-interpolate 3.0.4, @types/d3-selection 3.0.14, @types/d3-transition 3.0.9, @types/d3-zoom 3.0.9, @types/pako 2.0.4, @types/raf 3.4.3, @types/react 19.3.4, @types/react-dom 19.3.0, @types/trusted-types 2.0.7, @xyflow/react 13.1.0, @xyflow/system 1.0.2, base64-arraybuffer 1.0.2, canvg 3.0.11, classcat 5.0.5, clsx 2.1.1, core-js 3.52.0, css-line-break 2.1.0, cssesc 3.0.0, csstype 3.2.4, detect-node-es 1.1.0, fast-png 6.4.0, fflate 0.8.4, get-nonce 1.0.1, html2canvas 1.4.1, iobuffer 5.4.0, jspdf 4.2.1, performance-now 2.1.0, raf 3.4.1, react 19.3.1, react-compiler-runtime 1.0.0, react-dom 19.3.1, react-remove-scroll 2.7.2, react-remove-scroll-bar 2.3.9, react-style-singleton 2.2.3, regenerator-runtime 0.13.11, rgbcolor 1.0.1, scheduler 0.28.0, specificity 0.4.1, stackblur-canvas 2.7.0, svg-pathdata 6.0.3, svg2pdf.js 2.10.0, svgpath 2.7.3, tailwind-merge 3.7.3, text-segmentation 1.0.3, use-callback-ref 1.3.3, use-sidecar 1.1.3, utrie 1.0.2, zustand 5.1.0
+- **ISC** (9): d3-color 3.1.1, d3-dispatch 3.0.2, d3-drag 3.0.1, d3-interpolate 3.0.2, d3-selection 3.0.1, d3-timer 3.0.2, d3-transition 3.0.2, d3-zoom 3.0.1, lucide-react 1.94.0
+- **Apache-2.0 OR MIT** (2): @tauri-apps/api 2.13.0, @tauri-apps/plugin-dialog 2.9.0
+- **OFL-1.1** (2): @fontsource-variable/inter 5.3.2, @fontsource-variable/jetbrains-mono 5.3.1
+- **0BSD** (1): tslib 2.9.1
+- **Apache-2.0** (1): class-variance-authority 0.7.1
+- **Apache-2.0 OR MPL-2.0** (1): dompurify 3.5.2
+- **BSD-3-Clause** (1): d3-ease 3.0.2
+- **EPL-2.0 OR GPL-3.0-or-later** (1): elkjs 0.12.2
+- **MIT AND Zlib** (1): pako 2.2.0
